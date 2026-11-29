@@ -19,7 +19,7 @@ Speed
 User experience
 
 ## Output
-Article: The Basics of Blockchain Technology 
+### Article: The Basics of Blockchain Technology 
 
 Understanding Blockchain Technology Blockchain is a distributed digital ledger technology that enables information to be stored securely, transparently, and permanently across a network of computers. Unlike traditional databases, which are typically managed by a central authority, blockchain operates through a decentralized network where multiple participants maintain copies of the same data. 
 
@@ -37,7 +37,7 @@ Despite its advantages, blockchain has certain limitations. Some blockchain netw
 
 In conclusion, blockchain is an innovative technology that provides decentralized, transparent, and tamper-evident data management. Although challenges such as scalability, energy consumption, and implementation costs remain, blockchain continues to offer opportunities across industries including finance, healthcare, supply chain management, and digital identity management. 
 
-BASIC PROMPT 
+### BASIC PROMPT 
 
  Summarize the following article about Blockchain Technology.  
 
@@ -75,7 +75,7 @@ Scalability bottlenecks and slower transaction speeds than traditional payment n
 
  
 
-ROLE-BASED PROMPT:     
+### ROLE-BASED PROMPT:     
 
 Act as an experienced computer science professor who specializes in blockchain technology. Summarize the following article, "The Basics of Blockchain Technology," for undergraduate computer science students. Explain the important concepts in simple language while maintaining technical accuracy. Focus on the fundamental working principles, important features, applications, and limitations of blockchain. Avoid unnecessary technical jargon and ensure that the summary is easy for beginners to understand. 
 
@@ -154,8 +154,7 @@ Cost & Complexity: Deploying, integrating, and maintaining decentralized infrast
 Rigidity of Data: Because the ledger is designed to be permanent, correcting human errors or inaccurate entries after they are committed is notoriously difficult. 
 
  
-
-3. CONTEXT-BASED PROMPT     
+### CONTEXT-BASED PROMPT     
 
 You are preparing educational content for an online learning platform that provides short research and technology summaries to undergraduate students. The students are beginners in blockchain technology. They need to understand the fundamental concepts without reading the entire technical article. Summarize the following article about Blockchain Technology. Prioritize the working mechanism of blockchain, cryptographic hashing, consensus mechanisms, decentralization, real-world applications, and limitations. Make the summary informative and educational so that students can understand the topic and use it for examination preparation. 
 
@@ -237,7 +236,7 @@ Data Immutability Challenges: Because records are permanent by design, correctin
 
  
 
-4.CONSTRAINT-BASED PROMPT     
+### CONSTRAINT-BASED PROMPT     
 
 Summarize the following article about Blockchain Technology by following these constraints: 
 
@@ -274,8 +273,7 @@ Participants agree on valid transactions using consensus mechanisms like Proof o
 Beyond cryptocurrencies, blockchain supports supply chain product tracking, secure healthcare records, faster cross-border banking, and self-executing smart contracts. However, the technology faces limitations, including slow scalability, high electricity use in PoW networks, expensive and complex implementation, and difficulty correcting inaccurate data once recorded. 
 
  
-
-5. OUTPUT FORMAT-BASED PROMPT     
+### OUTPUT FORMAT-BASED PROMPT     
 
 Summarize the following article about Blockchain Technology for undergraduate students. Present the summary using the following structure: 
 
